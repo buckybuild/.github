@@ -12,7 +12,6 @@ Bucky works with municipal planning, permitting, economic development and counci
 
 - **[Bucky MCP](https://buckybuild.com/en/mcp)**: use Bucky from your AI assistant.
 - **[Company Branding](https://github.com/buckybuild/claude-code-company-branding)**: open source. Claude Code in your company's colours, from one brand file.
-- **[Sparelane](https://github.com/buckybuild/sparelane)**: open source. Use the AI plans you already pay for, from Claude Code.
 
 <p align="center">
 <a href="https://buckybuild.com">Website</a> &nbsp;·&nbsp; <a href="https://buckybuild.com/en/book-demo">Book a demo</a> &nbsp;·&nbsp; <a href="https://buckybuild.com/en/about-us">About us</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/buckybuild">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/bucky_build">X</a>
